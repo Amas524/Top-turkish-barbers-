@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Turkish Barbers | Shrewsbury</title>
+<meta name="description" content="Traditional Turkish barbering at Top Turkish Barbers, Shrewsbury. Contact us on WhatsApp to enquire about appointments.">
+<meta name="theme-color" content="#101010">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{--black:#101010;--dark:#191919;--gold:#c9a45c;--cream:#f5f0e7;--muted:#aaa49a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,90%);margin:auto}
+.topbar{background:#080808;color:var(--gold);text-align:center;padding:9px;font-size:11px;letter-spacing:2px}
+header{position:sticky;top:0;z-index:10;background:#101010f5;border-bottom:1px solid #c9a45c44}
+.nav{min-height:75px;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.brand{font:700 21px "Playfair Display",serif}
+.brand span{color:var(--gold)}
+.nav-links{display:flex;gap:24px;align-items:center;font-size:13px}
+.nav-links a:hover{color:var(--gold)}
+.button{display:inline-block;padding:14px 22px;background:var(--gold);color:#111;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;border:1px solid var(--gold);transition:.2s}
+.button:hover{background:transparent;color:var(--gold)}
+.outline{background:transparent;color:var(--cream);border-color:#aaa}
+.hero{min-height:630px;display:flex;align-items:center;background:linear-gradient(90deg,#080808ed,#08080899,#08080822),url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=85") center/cover}
+.hero-content{max-width:680px;padding:80px 0}
+.eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px}
+h1,h2,h3{font-family:"Playfair Display",serif;line-height:1.2}
+h1{font-size:clamp(45px,7vw,78px);margin-bottom:22px;text-transform:uppercase}
+h1 span{color:var(--gold)}
+.hero p,.section-heading p{color:#c9c3b9;max-width:520px;margin-bottom:28px;font-size:15px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.section{padding:85px 0}
+.heading{text-align:center;max-width:650px;margin:0 auto 45px}
+.heading h2{font-size:clamp(32px,5vw,47px)}
+.heading p{color:var(--muted);font-size:14px;margin-top:15px}
+.line{height:2px;width:55px;background:var(--gold);margin:18px auto}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-photo{width:100%;height:440px;object-fit:cover;object-position:center}
+.about-copy h2{font-size:43px;margin-bottom:20px}
+.about-copy p{color:var(--muted);font-size:14px;margin-bottom:17px}
+.services{background:var(--dark)}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.service{background:#222;padding:28px 20px;border:1px solid #c9a45c33;transition:.2s}
+.service:hover{border-color:var(--gold);transform:translateY(-5px)}
+.service small{color:var(--gold);letter-spacing:2px}
+.service h3{font-size:21px;margin:22px 0 10px}
+.service p{font-size:13px;color:var(--muted)}
+.gallery-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.gallery-grid img{width:100%;height:350px;object-fit:cover}
+.gallery-grid img:first-child{object-position:center}
+.gallery-note{text-align:center;color:var(--muted);font-size:12px;margin-top:16px}
+.booking{text-align:center;background:linear-gradient(#080808d9,#080808e8),url("https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1800&q=85") center/cover}
+.booking h2{font-size:clamp(34px,5vw,50px);margin-bottom:18px}
+.booking p{max-width:560px;color:#ccc;margin:0 auto 26px;font-size:14px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px}
+.contact-copy h2{font-size:42px;margin-bottom:18px}
+.contact-copy>p{color:var(--muted);font-size:14px;margin-bottom:25px}
+.contact-item{margin-bottom:20px}
+.contact-item strong{display:block;color:var(--gold);font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.contact-item p,.contact-item a{font-size:14px;color:#ddd}
+.hours{background:var(--dark);padding:30px;border:1px solid #c9a45c33}
+.hours h3{font-size:27px;margin-bottom:20px}
+.hours-row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #383838;font-size:13px}
+.hours-row span:last-child{color:var(--gold);text-align:right}
+.walkins{color:var(--gold);font-size:12px;letter-spacing:1px;margin-top:18px}
+footer{background:#080808;padding:27px 0;border-top:1px solid #c9a45c33}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+footer p{color:#999;font-size:12px}
+footer .credit{color:var(--gold)}
+@media(max-width:800px){
+.nav-links{gap:12px;font-size:11px}
+.nav-book{display:none}
+.about-grid,.contact-grid{grid-template-columns:1fr}
+.service-grid{grid-template-columns:repeat(2,1fr)}
+.about-photo{height:350px}
+}
+@media(max-width:480px){
+.brand{font-size:16px}
+.nav-links{gap:10px}
+.nav-links a{font-size:10px}
+.hero{min-height:550px}
+.hero p{font-size:14px}
+.section{padding:65px 0}
+.button{padding:13px 15px;font-size:10px}
+.gallery-grid{grid-template-columns:1fr}
+.gallery-grid img{height:270px}
+.service{padding:22px 14px}
+.service h3{font-size:18px}
+.hours{padding:23px 17px}
+}
+</style>
+</head>
+
+<body>
+<div class="topbar">Traditional Turkish Barbering · Shrewsbury, United Kingdom</div>
+
+<header>
+<div class="container nav">
+<a href="#home" class="brand">TOP <span>TURKISH</span> BARBERS</a>
+<nav class="nav-links" aria-label="Main navigation">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+<a class="nav-book" href="https://wa.me/447784300001?text=Hello%20Top%20Turkish%20Barbers%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment.%20Please%20let%20me%20know%20your%20availability." target="_blank" rel="noopener">Book Now</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+<div class="eyebrow">The Turkish Barbering Experience</div>
+<h1>The Art of a <span>Perfect Cut.</span></h1>
+<p>Experience traditional Turkish barbering and classic grooming in Shrewsbury. A fresh cut, a clean finish and attention to detail.</p>
+<div class="actions">
+<a class="button" href="https://wa.me/447784300001?text=Hello%20Top%20Turkish%20Barbers%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment.%20Please%20let%20me%20know%20your%20availability." target="_blank" rel="noopener">Book an Appointment</a>
+<a class="button outline" href="#services">Explore Services</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="about">
+<div class="container about-grid">
+<img class="about-photo" src="top-turkish-interior.jpg" alt="Inside Top Turkish Barbers, showing the barber and customer">
+<div class="about-copy">
+<div class="eyebrow">Welcome to Top Turkish Barbers</div>
+<h2>Classic Craft.<br>Modern Style.</h2>
+<div class="line" style="margin-left:0"></div>
+<p>Discover traditional Turkish barbering at Top Turkish Barbers in Shrewsbury.</p>
+<p>Whether you're looking for a fresh haircut, a beard trim, a head shave or a traditional hot towel shave, get in touch to enquire about the service you need.</p>
+<a class="button" href="tel:+447784300001">Call the Barbershop</a>
+</div>
+</div>
+</section>
+
+<section class="section services" id="services">
+<div class="container">
+<div class="heading">
+<div class="eyebrow">What We Offer</div>
+<h2>Our Services</h2>
+<div class="line"></div>
+<p>Explore the grooming services available at Top Turkish Barbers. Contact the barbershop for service and price enquiries.</p>
+</div>
+<div class="service-grid">
+<article class="service"><small>01 / SERVICE</small><h3>Men's Haircut</h3><p>Enquire about a fresh cut and your preferred style.</p></article>
+<article class="service"><small>02 / SERVICE</small><h3>Beard Trim</h3><p>Ask about beard grooming and shaping.</p></article>
+<article class="service"><small>03 / SERVICE</small><h3>Head Shave</h3><p>Get in touch to enquire about a traditional head shave.</p></article>
+<article class="service"><small>04 / SERVICE</small><h3>Hot Towel Shave</h3><p>Ask about the classic hot towel shaving experience.</p></article>
+</div>
+</div>
+</section>
+
+<section class="section" id="gallery">
+<div class="container">
+<div class="heading">
+<div class="eyebrow">A Look Inside</div>
+<h2>Our Barbershop</h2>
+<div class="line"></div>
+<p>Take a look at the actual Top Turkish Barbers shop in Shrewsbury.</p>
+</div>
+<div class="gallery-grid">
+<img src="top-turkish-storefront.jpg" alt="Exterior of Top Turkish Barbers in Shrewsbury">
+<img src="top-turkish-interior.jpg" alt="Interior of Top Turkish Barbers">
+</div>
+<p class="gallery-note">Photos of the actual barbershop.</p>
+</div>
+</section>
+
+<section class="section booking">
+<div class="container">
+<div class="eyebrow">Your Next Fresh Look Starts Here</div>
+<h2>Ready for Your Next Cut?</h2>
+<p>Contact the barbershop on WhatsApp to enquire about availability. Prefer to visit in person? Walk-ins are welcome.</p>
+<a class="button" href="https://wa.me/447784300001?text=Hello%20Top%20Turkish%20Barbers%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment.%20Please%20let%20me%20know%20your%20availability." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="container contact-grid">
+<div class="contact-copy">
+<div class="eyebrow">Find Us</div>
+<h2>Visit the Barbershop.</h2>
+<p>Find Top Turkish Barbers in Shrewsbury or contact the team directly for enquiries.</p>
+<div class="contact-item"><strong>Address</strong><p>12 Mount Pleasant Road,<br>Shrewsbury, SY1 3BQ,<br>United Kingdom</p></div>
+<div class="contact-item"><strong>Phone</strong><a href="tel:+447784300001">+44 7784 300001</a></div>
+<div class="contact-item"><strong>WhatsApp</strong><a href="https://wa.me/447784300001" target="_blank" rel="noopener">Message the Barbershop</a></div>
+<a class="button outline" href="https://www.google.com/maps/search/?api=1&query=12+Mount+Pleasant+Road%2C+Shrewsbury%2C+SY1+3BQ" target="_blank" rel="noopener">Get Directions</a>
+</div>
+
+<div class="hours">
+<h3>Opening Hours</h3>
+<div class="hours-row"><span>Monday – Saturday</span><span>9:00am – 6:30pm</span></div>
+<div class="hours-row"><span>Sunday</span><span>10:00am – 4:00pm</span></div>
+<div class="walkins">Walk-ins welcome</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container footer-inner">
+<p>© <span id="year"></span> Top Turkish Barbers. All rights reserved.</p>
+<p class="credit">Website concept by Amastech Web</p>
+</div>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
